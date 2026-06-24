@@ -1,0 +1,1 @@
+# CategoryOut pydantic schema
