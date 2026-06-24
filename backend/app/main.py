@@ -1,10 +1,19 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 from sqlalchemy import text
 
-from .database import SessionLocal
+from .database import SessionLocal, init_db
 
-app = FastAPI(title="Journal Prompt Generator")
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    init_db()
+    yield
+
+
+app = FastAPI(title="Journal Prompt Generator", lifespan=lifespan)
 
 
 @app.get("/health")
