@@ -1,1 +1,74 @@
-{"categories": []}
+{
+  "categories": [
+    {
+      "name": "Gratitude",
+      "slug": "gratitude",
+      "prompts": [
+        "Describe a small kindness someone showed you this week that you almost didn't notice. What made it land?",
+        "What is something your body did today that you took for granted? Sit with what it would mean to lose it.",
+        "Think of a person who shaped you without knowing it. What would you want them to know?",
+        "Name something in your home that you genuinely love. What is the story behind it?",
+        "What difficult experience from your past are you now, unexpectedly, grateful for? What did it teach you?",
+        "Describe a meal, season, or time of day that reliably brings you joy. What specifically is it about that thing?",
+        "Who in your life shows up quietly and consistently, without fanfare? What does their steadiness give you?",
+        "Think about a skill or ability you have that once took real effort to build. What would life look like without it?"
+      ]
+    },
+    {
+      "name": "Self-Reflection",
+      "slug": "self-reflection",
+      "prompts": [
+        "What belief about yourself have you held the longest? Where did it come from, and does it still hold up?",
+        "Describe the version of yourself you perform for others versus the one you are when totally alone. Where do they diverge?",
+        "What emotion do you find hardest to sit with? What do you usually do instead of feeling it?",
+        "Think of a decision you've been avoiding. What are you actually afraid will happen if you make it?",
+        "What does your inner critic sound like? Whose voice does it most resemble?",
+        "When do you feel most like yourself — not the role you play, but you? What conditions make that possible?",
+        "What have you forgiven others for that you haven't yet forgiven yourself for?",
+        "If your closest friend described you honestly, what would they say that you'd struggle to hear?"
+      ]
+    },
+    {
+      "name": "Goals & Growth",
+      "slug": "goals-growth",
+      "prompts": [
+        "What is something you keep saying you'll do 'someday'? What would have to be true for someday to become now?",
+        "Describe the gap between the person you are today and the person you want to be. What's one specific thing sitting in that gap?",
+        "What habit have you tried and failed to build more than once? What does the pattern of failure tell you?",
+        "Think about a goal you've already achieved. What did success actually feel like compared to how you imagined it?",
+        "What does 'enough' look like for you — in work, in relationships, in achievement? Can you picture it clearly?",
+        "Who do you envy, and what does that envy reveal about something you want for yourself?",
+        "What would you pursue if you were certain you wouldn't be judged for trying and failing?",
+        "Name one thing you are better at now than you were five years ago. What made the growth happen?"
+      ]
+    },
+    {
+      "name": "Relationships",
+      "slug": "relationships",
+      "prompts": [
+        "Describe a relationship in your life that changed you in a way you didn't expect. What shifted?",
+        "What do you need from the people close to you that you rarely ask for directly? Why don't you ask?",
+        "Think about a conflict you've never fully resolved. What would it take to actually close it?",
+        "Who in your life do you show up for fully, and who do you hold something back from? What's the difference?",
+        "Describe the moment you felt most understood by another person. What made that possible?",
+        "What pattern keeps appearing across your relationships — with friends, partners, or colleagues?",
+        "Think about someone you've drifted from. Was it deliberate, circumstantial, or something you're still sorting out?",
+        "What is something you wish your family understood about you that you've never found the right words for?"
+      ]
+    },
+    {
+      "name": "Mindfulness",
+      "slug": "mindfulness",
+      "prompts": [
+        "Describe where you are right now using only sensory detail — what you see, hear, feel, smell. Stay with it.",
+        "What thought has been running in the background of your mind for the past few days? Give it space to be named.",
+        "Notice your breathing right now. When in your day do you forget to breathe fully? What's happening in those moments?",
+        "What are you rushing toward? What would it cost you to slow down?",
+        "Think about the last time you were fully absorbed in something — time disappeared. What were you doing?",
+        "What does your body feel like right now, honestly? Where is it holding tension, and what might that tension be about?",
+        "What story are you telling yourself about today? Is it true, or is it a habit of thought?",
+        "Pick one ordinary thing you did today — making coffee, walking to the car. Describe it as if it were the first time."
+      ]
+    }
+  ]
+}
