@@ -5,6 +5,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
 
 from .database import SessionLocal, init_db
+from .routers import sessions
 
 
 @asynccontextmanager
@@ -14,6 +15,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Journal Prompt Generator", lifespan=lifespan)
+
+app.include_router(sessions.router)
 
 
 @app.get("/health")
